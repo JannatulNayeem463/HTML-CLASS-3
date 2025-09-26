@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML CLASS 2</title>
+  <style>
+    table {
+      width: 90%;
+      margin: 20px auto;
+      border-collapse: collapse;
+      align-content: center;
+      text-align: center;
+    }
+
+    th, td {
+      border: 3px solid #555;
+      padding: 10px;
+    }
+    
+     
+    tr.row1 { background-color: #FFCCCC; }
+    tr.row2 { background-color: #CCFFCC; }
+    tr.row3 { background-color: #CCCCFF; }
+    tr.row4 { background-color: #FFFFCC; }
+    tr.row5 { background-color: #CCFFFF; }
+    tr.row6 { background-color: #F0D9FF; }
+
+   
+    td.col1 { background-color: #FFE0B2; }
+    td.col2 { background-color: #C8E6C9; }
+    td.col3 { background-color: #BBDEFB; }
+    td.col4 { background-color: #FFF9C4; }
+    td.col5 { background-color: #D1C4E9; }
+
+
+    th {
+      background-color: #a77f91;
+      color: white;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <h1 align="center">Table Heading</h1>
+    <tr>
+      <th rowspan="3">1</th>
+      <th rowspan="3" colspan="2">2</th>
+      <th>3</th>
+      <th>4</th>
+      
+    </tr>
+    <tr class="row1" >
+      
+      <td class="co14" colspan="2">1-2</td>
+      
+    </tr>
+    <tr class="row2">
+      
+      <td class="co13" rowspan="3" >2-2</td>
+      <td class="co15">2-3</td>
+      
+    </tr>
+    <tr class="row3">
+      <td class="co14">3-1</td>
+      <td class="col2">3-2</td>
+      <td class="co11">3-3</td>
+      <td class="col4">3-4</td>
+     
+    </tr>
+    <tr class="row4">
+      <td class="co15" rowspan="2">4-1</td>
+      <td class="col2">4-2</td>
+      <td class="col3">4-3</td>
+      <td class="co11">4-4</td>
+      
+    </tr>
+    <tr class="row5">
+      <td class="co13" colspan="2" >5-1</td>
+      <td class="col4" >5-2</td>
+      <td class="co12">5-3</td>
+      
+    </tr>
+    <tr class="row6">
+      <td class="co15">6-1</td>
+      <td class="col2">6-2</td>
+      <td class="col4" >6-3</td>
+      <td class="col3" >6-4</td>
+      <td class="col3" >6-4</td>
+    </tr>
+  </table>
+
+</body>
+</html>
